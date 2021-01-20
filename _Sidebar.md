@@ -1,1 +1,1 @@
-[The url to refer](https://github.com/sowmyarajshree/Training-Codes.wiki.git)
+https://github.com/frappe/erpnext/wiki/_pages
